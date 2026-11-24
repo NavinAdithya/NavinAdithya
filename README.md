@@ -82,7 +82,7 @@ Explore my repositories to see what I'm building! From full-stack web applicatio
 |------|-----|
 | 🎨 **Portfolio** | [navinadithya.github.io/Portfolio/](https://navinadithya.github.io/Portfolio/) |
 | 💼 **GitHub** | [@NavinAdithya](https://github.com/NavinAdithya) |
-| 🔗 **LinkedIn** | [Connect with me](https://linkedin.com/in/NavinAdithya) |
+| 🔗 **LinkedIn** | [Connect with me](https://www.linkedin.com/in/navin-adithya-540448348/) |
 
 </div>
 
